@@ -114,7 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------- ТАЙМЕР ОБРАТНОГО ОТСЧЁТА ----------
 
-  const targetDate = new Date('2026-09-19T12:00:00+03:00').getTime();
+  const targetDate = new Date('2026-07-16T12:00:00+03:00').getTime();
 
   const daysEl = document.getElementById('cd-days');
   const hoursEl = document.getElementById('cd-hours');
@@ -234,7 +234,7 @@ document.addEventListener('DOMContentLoaded', () => {
       };
 
       const BACKEND_URL =
-        'https://wedding-yulia-francesco-backend.vercel.app/api/send';
+        'https://wedding-backend-taupe.vercel.app/api/form';
 
       fetch(BACKEND_URL, {
         method: 'POST',
